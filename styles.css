@@ -312,7 +312,7 @@ header.app-header {
 /* --- NEW INTRODUCTORY HERO COVER (Shaded storefront image) --- */
 .intro-hero {
   position: relative;
-  background-image: linear-gradient(rgba(11, 37, 69, 0.78), rgba(11, 37, 69, 0.78)), url('./IMG_1752.jpg');
+  background-image: linear-gradient(rgba(11, 37, 69, 0.78), rgba(11, 37, 69, 0.78)), url('./IMG_1752.jpg?v=2');
   background-size: cover;
   background-position: center 30%;
   background-repeat: no-repeat;
@@ -1852,7 +1852,7 @@ footer.app-footer {
     display: flex !important;
     min-block-size: calc(100vh - 110px) !important; /* Elegant full height welcoming! */
     padding: var(--spacing-lg) var(--spacing-md) !important;
-    background-image: linear-gradient(rgba(11, 37, 69, 0.84), rgba(11, 37, 69, 0.84)), url('./IMG_1752.jpg') !important;
+    background-image: linear-gradient(rgba(11, 37, 69, 0.84), rgba(11, 37, 69, 0.84)), url('./IMG_1752.jpg?v=2') !important;
     background-size: cover !important;
     background-position: center 30% !important;
     align-items: center !important;
