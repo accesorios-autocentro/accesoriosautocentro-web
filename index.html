@@ -17,7 +17,7 @@
   <meta property="og:locale" content="es_AR">
 
   <!-- Core Stylesheets -->
-  <link rel="stylesheet" href="styles.css?v=21">
+  <link rel="stylesheet" href="styles.css?v=22">
 </head>
 <body>
 
@@ -116,26 +116,66 @@
   <section class="brand-ticker-section" aria-label="Marcas con las que trabajamos">
     <div class="brand-ticker-container">
       <div class="brand-ticker-track">
-        <!-- List of brands replicated to allow seamless loop -->
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/toyota.svg" alt="Toyota">
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/ford.svg" alt="Ford">
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/volkswagen.svg" alt="Volkswagen">
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/peugeot.svg" alt="Peugeot">
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/chevrolet.svg" alt="Chevrolet">
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/fiat.svg" alt="Fiat">
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/renault.svg" alt="Renault">
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/mercedes.svg" alt="Mercedes-Benz">
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/honda.svg" alt="Honda">
-        <!-- Duplicated items for infinite scroll -->
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/toyota.svg" alt="Toyota">
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/ford.svg" alt="Ford">
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/volkswagen.svg" alt="Volkswagen">
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/peugeot.svg" alt="Peugeot">
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/chevrolet.svg" alt="Chevrolet">
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/fiat.svg" alt="Fiat">
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/renault.svg" alt="Renault">
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/mercedes.svg" alt="Mercedes-Benz">
-        <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/honda.svg" alt="Honda">
+        <!-- First seamless half (3x cycle so it always exceeds viewport width) -->
+        <div class="brand-ticker-group">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/toyota.svg" alt="Toyota">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/ford.svg" alt="Ford">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/volkswagen.svg" alt="Volkswagen">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/peugeot.svg" alt="Peugeot">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/chevrolet.svg" alt="Chevrolet">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/fiat.svg" alt="Fiat">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/renault.svg" alt="Renault">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/mercedes.svg" alt="Mercedes-Benz">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/honda.svg" alt="Honda">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/toyota.svg" alt="" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/ford.svg" alt="" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/volkswagen.svg" alt="" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/peugeot.svg" alt="" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/chevrolet.svg" alt="" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/fiat.svg" alt="" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/renault.svg" alt="" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/mercedes.svg" alt="" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/honda.svg" alt="" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/toyota.svg" alt="" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/ford.svg" alt="" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/volkswagen.svg" alt="" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/peugeot.svg" alt="" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/chevrolet.svg" alt="" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/fiat.svg" alt="" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/renault.svg" alt="" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/mercedes.svg" alt="" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/honda.svg" alt="" aria-hidden="true">
+        </div>
+        <!-- Identical second half for zero-gap infinite loop -->
+        <div class="brand-ticker-group" aria-hidden="true">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/toyota.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/ford.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/volkswagen.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/peugeot.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/chevrolet.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/fiat.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/renault.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/mercedes.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/honda.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/toyota.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/ford.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/volkswagen.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/peugeot.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/chevrolet.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/fiat.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/renault.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/mercedes.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/honda.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/toyota.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/ford.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/volkswagen.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/peugeot.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/chevrolet.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/fiat.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/renault.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/mercedes.svg" alt="">
+          <img class="brand-logo-img" src="https://unpkg.com/simple-icons@v11/icons/honda.svg" alt="">
+        </div>
       </div>
     </div>
   </section>

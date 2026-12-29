@@ -475,12 +475,18 @@ header.app-header {
 
 .brand-ticker-track {
   display: flex;
-  gap: var(--spacing-xl);
-  padding-inline-end: var(--spacing-xl);
   inline-size: max-content;
-  animation: ticker 22s linear infinite;
+  animation: ticker 54s linear infinite;
   will-change: transform;
   align-items: center;
+}
+
+.brand-ticker-group {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: var(--spacing-xl);
+  padding-inline-end: var(--spacing-xl);
 }
 
 .brand-ticker-container:hover .brand-ticker-track {
@@ -2070,8 +2076,9 @@ footer.app-footer {
     height: 28px;
   }
 
-  .brand-ticker-track {
+  .brand-ticker-group {
     gap: var(--spacing-lg);
+    padding-inline-end: var(--spacing-lg);
   }
 
   /* Stacked Selector Filters inside open bar */
@@ -2431,7 +2438,7 @@ footer.app-footer {
   }
 
   .brand-ticker-track {
-    animation: ticker 45s linear infinite !important;
+    animation: ticker 90s linear infinite !important;
   }
 
   .wsp-floating-btn {
