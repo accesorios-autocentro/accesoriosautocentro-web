@@ -578,7 +578,7 @@ export function buildVehicleInquiryWhatsAppUrl(
   const cleanProduct = String(product ?? "").trim();
 
   const lines = [
-    "Hola Acc. Autocentro! Quiero consultar/pedir el siguiente repuesto:",
+    "Hola Acc. Autocentro Rosario! Quiero consultar/pedir el siguiente repuesto:",
     "",
     `*Producto que necesito:* ${cleanProduct}`,
     "",
