@@ -572,7 +572,7 @@ export function normalizeCatalogImportRows(matrixRows, { vatMultiplier = 1 } = {
  */
 export function buildVehicleInquiryWhatsAppUrl(
   { brand, model, year, product, fullName, phone } = {},
-  whatsappNum = "5493416055274"
+  whatsappNum = "5493413267140"
 ) {
   const clean = (val) => String(val ?? "").replace(/\s+/g, " ").trim();
   const cleanProduct = String(product ?? "").trim();

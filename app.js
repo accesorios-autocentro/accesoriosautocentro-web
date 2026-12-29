@@ -1,5 +1,5 @@
 import { supabase, fetchAllProducts } from "./supabase-client.js?v=2";
-import { escapeHtml, normalizeName, buildVehicleInquiryWhatsAppUrl } from "./erp-logic.mjs?v=6";
+import { escapeHtml, normalizeName, buildVehicleInquiryWhatsAppUrl } from "./erp-logic.mjs?v=7";
 
 // --- MAIN APPLICATION LOGIC ---
 document.addEventListener("DOMContentLoaded", () => {
@@ -834,7 +834,7 @@ document.addEventListener("DOMContentLoaded", () => {
       cartSubtotalEl.textContent = "$0";
       cartGrandTotalEl.textContent = "$0";
       cartBadgeCountEl.textContent = "0";
-      checkoutBtn.setAttribute("href", "https://wa.me/5493416055274");
+      checkoutBtn.setAttribute("href", "https://wa.me/5493413267140");
       checkoutBtn.setAttribute("aria-disabled", "true");
       checkoutBtn.classList.add("is-disabled");
       return;
@@ -891,7 +891,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // --- WHATSAPP INTEGRATION SERIALIZATION FLOW ---
   function buildWhatsAppOrderUrl(cartItems) {
-    const whatsappNum = "5493416055274";
+    const whatsappNum = "5493413267140";
     if (!Array.isArray(cartItems) || cartItems.length === 0) {
       return `https://wa.me/${whatsappNum}`;
     }

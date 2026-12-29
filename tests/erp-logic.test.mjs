@@ -514,7 +514,7 @@ test("buildVehicleInquiryWhatsAppUrl: builds encoded wa.me link with vehicle, pr
     phone: "341 555-1234"
   });
 
-  assert.ok(url.startsWith("https://wa.me/5493416055274?text="));
+  assert.ok(url.startsWith("https://wa.me/5493413267140?text="));
   const decoded = decodeURIComponent(url.split("?text=")[1]);
   assert.match(decoded, /Óptica delantera derecha y juego de alfombras/);
   assert.match(decoded, /Marca: Toyota/);
