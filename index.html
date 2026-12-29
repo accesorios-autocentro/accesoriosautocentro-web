@@ -336,7 +336,6 @@
             <div class="inquiry-field-row">
               <div class="inquiry-field">
                 <label for="inquiry-brand">Marca del vehículo <span class="req-mark" aria-hidden="true">*</span></label>
-                <span id="brand-hint" class="field-hint">Elegí de la lista o escribí la marca.</span>
                 <input
                   type="text"
                   id="inquiry-brand"
@@ -344,7 +343,6 @@
                   list="brand-suggestions"
                   placeholder="Ej. Volkswagen"
                   maxlength="50"
-                  aria-describedby="brand-hint"
                   aria-invalid="false"
                   data-error="brand-error"
                   enterkeyhint="next"
@@ -371,14 +369,12 @@
 
               <div class="inquiry-field">
                 <label for="inquiry-model">Modelo <span class="req-mark" aria-hidden="true">*</span></label>
-                <span id="model-hint" class="field-hint">Versión o carrocería si sabés (ej. 5 puertas).</span>
                 <input
                   type="text"
                   id="inquiry-model"
                   name="model"
                   placeholder="Ej. Gol Trend / Hilux"
                   maxlength="60"
-                  aria-describedby="model-hint"
                   aria-invalid="false"
                   data-error="model-error"
                   enterkeyhint="next"
@@ -391,7 +387,6 @@
 
               <div class="inquiry-field inquiry-field-year">
                 <label for="inquiry-year">Año <span class="req-mark" aria-hidden="true">*</span></label>
-                <span id="year-hint" class="field-hint">4 dígitos (ej. 2018).</span>
                 <input
                   type="text"
                   id="inquiry-year"
@@ -400,7 +395,6 @@
                   pattern="(19[5-9][0-9]|20[0-2][0-9])"
                   maxlength="4"
                   placeholder="2018"
-                  aria-describedby="year-hint"
                   aria-invalid="false"
                   data-error="year-error"
                   enterkeyhint="next"
@@ -463,7 +457,6 @@
 
               <div class="inquiry-field">
                 <label for="inquiry-phone">Número de Teléfono <span class="req-mark" aria-hidden="true">*</span></label>
-                <span id="phone-hint" class="field-hint">Con característica (ej. 341 555-1234).</span>
                 <input
                   type="tel"
                   id="inquiry-phone"
@@ -474,7 +467,6 @@
                   minlength="7"
                   maxlength="20"
                   placeholder="341 555-1234"
-                  aria-describedby="phone-hint"
                   aria-invalid="false"
                   data-error="phone-error"
                   enterkeyhint="send"
