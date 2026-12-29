@@ -1,5 +1,5 @@
 import { supabase, fetchAllProducts } from "./supabase-client.js?v=2";
-import { escapeHtml, normalizeName, buildVehicleInquiryWhatsAppUrl } from "./erp-logic.mjs?v=4";
+import { escapeHtml, normalizeName, buildVehicleInquiryWhatsAppUrl } from "./erp-logic.mjs?v=5";
 
 // --- MAIN APPLICATION LOGIC ---
 document.addEventListener("DOMContentLoaded", () => {
@@ -896,7 +896,7 @@ document.addEventListener("DOMContentLoaded", () => {
       return `https://wa.me/${whatsappNum}`;
     }
 
-    let message = "Hola Accesorios Autocentro S.R.L.! Me gustaría realizar el siguiente pedido:\n\n";
+    let message = "Hola Acc. Autocentro! Me gustaría realizar el siguiente pedido:\n\n";
 
     let subtotal = 0;
     cartItems.forEach((item) => {
@@ -906,7 +906,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     message += `\n*Total del Pedido: ${formatARS(subtotal)}*\n\n`;
-    message += "¿Tienen disponibilidad para retirar por el local de *Corrientes 579, S2000 Rosario, Santa Fe*?";
+    message += "¿Tienen disponibilidad y opciones de envío?";
 
     const encodedText = encodeURIComponent(message);
     return `https://wa.me/${whatsappNum}?text=${encodedText}`;
