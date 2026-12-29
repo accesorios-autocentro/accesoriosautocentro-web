@@ -476,14 +476,21 @@ header.app-header {
 .brand-ticker-track {
   display: flex;
   gap: var(--spacing-xl);
+  padding-inline-end: var(--spacing-xl);
   inline-size: max-content;
-  animation: ticker 30s linear infinite;
+  animation: ticker 22s linear infinite;
+  will-change: transform;
   align-items: center;
+}
+
+.brand-ticker-container:hover .brand-ticker-track {
+  animation-play-state: paused;
 }
 
 .brand-logo-img {
   height: 36px;
   width: auto;
+  flex-shrink: 0;
   opacity: 0.45;
   filter: invert(12%) sepia(43%) saturate(1900%) hue-rotate(195deg) brightness(95%) contrast(100%);
   transition: opacity 0.3s ease, filter 0.3s ease, transform 0.3s ease;
@@ -2411,7 +2418,7 @@ footer.app-footer {
 
 /* Reduced Motion Settings */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+  *:not(.brand-ticker-track), *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
@@ -2424,8 +2431,7 @@ footer.app-footer {
   }
 
   .brand-ticker-track {
-    animation: none !important;
-    overflow-x: auto;
+    animation: ticker 45s linear infinite !important;
   }
 
   .wsp-floating-btn {
